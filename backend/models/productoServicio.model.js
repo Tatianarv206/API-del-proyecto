@@ -21,6 +21,3 @@ const productoServicioSchema = new mongoose.Schema({
 });
 module.exports = mongoose.model('ProductoServicio', productoServicioSchema);
 
-
-
-

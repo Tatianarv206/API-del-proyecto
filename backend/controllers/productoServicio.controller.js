@@ -45,4 +45,3 @@ productoServicioCtrl.eliminar = async (req, res) => {
  
 module.exports = productoServicioCtrl;
 
-
